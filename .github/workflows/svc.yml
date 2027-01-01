@@ -1,5 +1,6 @@
 name: svc
 on:
+  pull_request:
   push:
     branches: [ci/all, ci/red]
 jobs:
